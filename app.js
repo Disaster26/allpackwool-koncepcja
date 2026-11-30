@@ -1,8 +1,9 @@
 (function(){
   var top=document.getElementById('top'),bg=document.getElementById('burger');
-  function zamknij(){top.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.setAttribute('aria-label','Otwórz menu')}
-  bg.addEventListener('click',function(){var o=top.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu')});
-  document.querySelectorAll('.lang a,[data-mail]').forEach(function(a){a.addEventListener('click',function(e){if(a.hasAttribute('data-mail')){return}e.preventDefault()})});
+  function zamknij(){top.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.setAttribute('aria-label',bg.dataset.otw||'Menu')}
+  bg.addEventListener('click',function(){var o=top.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?(bg.dataset.zam||'Menu'):(bg.dataset.otw||'Menu'))});
+  var ck=document.getElementById('cookies'),cb=document.getElementById('cok');
+  if(cb)cb.addEventListener('click',function(){try{localStorage.setItem('apw-cookies','1')}catch(e){}ck.hidden=true});
   document.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',zamknij)});
   var tk=false;function sc(){if(tk)return;tk=true;requestAnimationFrame(function(){top.classList.toggle('sc',window.pageYOffset>40);tk=false})}
   addEventListener('scroll',sc,{passive:true});sc();
