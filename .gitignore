@@ -2,3 +2,6 @@ build.py
 src.html
 *.part
 __pycache__/
+src.tpl
+tresci.py
+dodatki.css
