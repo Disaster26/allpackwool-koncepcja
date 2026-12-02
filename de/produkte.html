@@ -355,6 +355,23 @@ a.cicho{text-decoration:none}a.cicho:hover{color:var(--rust)}
 @media (max-width:480px){.tab{font-size:.84rem}.tab.cen th:nth-child(n+2),.tab.cen td:nth-child(n+2){width:7.6em}.tab.cen.dw th:nth-child(2),.tab.cen.dw td:nth-child(2){width:8.2em}}
 .phero+.ciemna{border-top:1px solid rgba(255,255,255,.14)}
 @media (max-width:600px){.cookies{left:8px;right:8px;bottom:8px;padding:10px 10px 10px 14px;font-size:.78rem;flex-wrap:nowrap;gap:12px}.cookies p{flex:1 1 auto}.cookies .btn{min-height:40px;padding:0 16px;flex:none}}
+#formularz{scroll-margin-top:var(--hh)}
+.phero.kh .wrap{padding:clamp(22px,2.6vw,48px) 0}
+.phero.kh h1{font-size:clamp(28px,2.7vw,50px);max-width:none}
+.phero.kh .lead{margin-top:10px}
+.kh-szybko{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 26px;font-weight:700}
+.kh-szybko a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45)}
+.kh-szybko a:hover{border-color:#fff}
+.sek.kf{padding-top:clamp(24px,3vw,56px)}
+.kontakt.fz{align-items:start}
+@media (min-width:1000px){.kontakt.fz{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}.kontakt.fz .kd{padding-top:8px}}
+.fbox h2{font-size:clamp(24px,2vw,36px)}
+.fbox .pk{margin:8px 0 18px}
+.kd .dane{margin-top:18px}
+@media (max-width:760px){.kh-szybko{display:none}}
+@media (min-width:1000px){.phero.kh .pt{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:6vw;align-items:end}
+.phero.kh .okr,.phero.kh h1,.phero.kh .lead{grid-column:1}
+.phero.kh .kh-szybko{grid-column:2;grid-row:1/4;flex-direction:column;align-items:flex-start;gap:12px;font-size:clamp(17px,1.1vw,22px);margin:0}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "AllPack Wool Sp. z o.o.", "url": "https://www.allpackwool.pl/", "telephone": "+48513391099", "email": "biuro@allpackwool.pl", "image": "https://www.allpackwool.pl/img/h-koldra-899.webp", "logo": "https://www.allpackwool.pl/img/logo.png", "address": {"@type": "PostalAddress", "streetAddress": "Topór 89", "postalCode": "05-320", "addressLocality": "Mrozy", "addressCountry": "PL"}, "vatID": "PL8222380711", "sameAs": ["https://www.facebook.com/people/AllPack-Wool/100091478498142/"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://www.allpackwool.pl/de/"}, {"@type": "ListItem", "position": 2, "name": "Produkte", "item": "https://www.allpackwool.pl/de/produkte.html"}]}</script>
@@ -366,7 +383,7 @@ a.cicho{text-decoration:none}a.cicho:hover{color:var(--rust)}
 <a class="logo" href="../de/" aria-label="AllPack Wool, Startseite"><img src="../img/logo.png" width="306" height="160" alt="AllPack Wool"></a>
 <nav class="menu" id="menu" aria-label="Hauptmenü">
 <a href="../de/leistungen.html">Leistungen</a>
-<a href="../de/preise.html">Preise</a>
+<a href="../de/preise.html">Preise für Züchter</a>
 <a href="../de/produkte.html" class="on" aria-current="page">Produkte</a>
 <a href="../de/alpakas-und-wolle.html">Alpakas und Wolle</a>
 <a href="../de/ueber-uns.html">Über uns</a>
@@ -422,7 +439,7 @@ a.cicho{text-decoration:none}a.cicho:hover{color:var(--rust)}
 <div class="gc"><h3>Weitere Produkte</h3><table class="tab cen dw"><thead><tr><th scope="col">Größe</th><th scope="col">Bruttopreis</th></tr></thead><tbody><tr><td>Autositz-Fußsack (500 g)</td><td>999,00&nbsp;PLN</td></tr><tr><td>Babyschlafsack / Steckkissen (500 g)</td><td>999,00&nbsp;PLN</td></tr><tr><td>Schlafsack mit Trägern (500 g)</td><td>999,00&nbsp;PLN</td></tr></tbody></table></div>
 </div>
 </div></section>
-<section class="cta ciemna"><div class="wrap"><p>Das passende Produkt gefunden? Schreiben Sie uns Größe und Füllgewicht, wir bestätigen den Termin.</p><a class="btn" href="../de/kontakt.html">Bestellung aufgeben</a></div></section>
+<section class="cta ciemna"><div class="wrap"><p>Das passende Produkt gefunden? Schreiben Sie uns Größe und Füllgewicht, wir bestätigen den Termin.</p><a class="btn" href="../de/kontakt.html#formularz">Bestellung aufgeben</a></div></section>
 </main>
 <footer class="stopka">
 <div class="wrap">
@@ -431,7 +448,7 @@ a.cicho{text-decoration:none}a.cicho:hover{color:var(--rust)}
 <img src="../img/logo-w.png" width="306" height="160" alt="AllPack Wool" loading="lazy">
 <p>Alpakavlies-Manufaktur. Waschen, Kardieren und Nähen mit Alpakawolle in Topór bei Mrozy, Polen.</p>
 </div>
-<div><h4>Leistungen</h4><ul><li><a href="../de/leistungen.html#pranie">Vlieswäsche</a></li><li><a href="../de/leistungen.html#greplowanie">Kardieren</a></li><li><a href="../de/leistungen.html#koldry">Bettdecken nähen</a></li><li><a href="../de/preise.html">Preise</a></li></ul></div>
+<div><h4>Leistungen</h4><ul><li><a href="../de/leistungen.html#pranie">Vlieswäsche</a></li><li><a href="../de/leistungen.html#greplowanie">Kardieren</a></li><li><a href="../de/leistungen.html#koldry">Bettdecken nähen</a></li><li><a href="../de/preise.html">Preise für Züchter</a></li></ul></div>
 <div><h4>Unternehmen</h4><ul><li><a href="../de/produkte.html">Produkte</a></li><li><a href="../de/alpakas-und-wolle.html">Alpakas und Wolle</a></li><li><a href="../de/ueber-uns.html">Über uns</a></li><li><a href="https://www.facebook.com/people/AllPack-Wool/100091478498142/" rel="noopener" target="_blank">Facebook</a></li></ul></div>
 <div><h4>Kontakt</h4><ul><li><a href="tel:+48513391099">+48 513 391 099</a></li><li><a href="mailto:biuro@allpackwool.pl">biuro@allpackwool.pl</a></li><li>Topór 89, 05-320 Mrozy</li></ul></div>
 </div>

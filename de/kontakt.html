@@ -17,7 +17,6 @@
 <meta property="og:image" content="https://www.allpackwool.pl/img/h-koldra-899.webp">
 <meta name="theme-color" content="#231812">
 <link rel="icon" href="../img/sygnet.png" type="image/png">
-<link rel="preload" as="image" href="../img/koldra-lozko-600.webp" imagesrcset="../img/koldra-lozko-600.webp 600w, ../img/koldra-lozko-899.webp 899w" imagesizes="(min-width:900px) 21vw, 50vw" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="../fonts/jost-rdzen.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../fonts/manrope-rdzen.woff2" crossorigin>
 <style>
@@ -355,6 +354,23 @@ a.cicho{text-decoration:none}a.cicho:hover{color:var(--rust)}
 @media (max-width:480px){.tab{font-size:.84rem}.tab.cen th:nth-child(n+2),.tab.cen td:nth-child(n+2){width:7.6em}.tab.cen.dw th:nth-child(2),.tab.cen.dw td:nth-child(2){width:8.2em}}
 .phero+.ciemna{border-top:1px solid rgba(255,255,255,.14)}
 @media (max-width:600px){.cookies{left:8px;right:8px;bottom:8px;padding:10px 10px 10px 14px;font-size:.78rem;flex-wrap:nowrap;gap:12px}.cookies p{flex:1 1 auto}.cookies .btn{min-height:40px;padding:0 16px;flex:none}}
+#formularz{scroll-margin-top:var(--hh)}
+.phero.kh .wrap{padding:clamp(22px,2.6vw,48px) 0}
+.phero.kh h1{font-size:clamp(28px,2.7vw,50px);max-width:none}
+.phero.kh .lead{margin-top:10px}
+.kh-szybko{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 26px;font-weight:700}
+.kh-szybko a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45)}
+.kh-szybko a:hover{border-color:#fff}
+.sek.kf{padding-top:clamp(24px,3vw,56px)}
+.kontakt.fz{align-items:start}
+@media (min-width:1000px){.kontakt.fz{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}.kontakt.fz .kd{padding-top:8px}}
+.fbox h2{font-size:clamp(24px,2vw,36px)}
+.fbox .pk{margin:8px 0 18px}
+.kd .dane{margin-top:18px}
+@media (max-width:760px){.kh-szybko{display:none}}
+@media (min-width:1000px){.phero.kh .pt{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:6vw;align-items:end}
+.phero.kh .okr,.phero.kh h1,.phero.kh .lead{grid-column:1}
+.phero.kh .kh-szybko{grid-column:2;grid-row:1/4;flex-direction:column;align-items:flex-start;gap:12px;font-size:clamp(17px,1.1vw,22px);margin:0}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "AllPack Wool Sp. z o.o.", "url": "https://www.allpackwool.pl/", "telephone": "+48513391099", "email": "biuro@allpackwool.pl", "image": "https://www.allpackwool.pl/img/h-koldra-899.webp", "logo": "https://www.allpackwool.pl/img/logo.png", "address": {"@type": "PostalAddress", "streetAddress": "Topór 89", "postalCode": "05-320", "addressLocality": "Mrozy", "addressCountry": "PL"}, "vatID": "PL8222380711", "sameAs": ["https://www.facebook.com/people/AllPack-Wool/100091478498142/"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://www.allpackwool.pl/de/"}, {"@type": "ListItem", "position": 2, "name": "Kontakt", "item": "https://www.allpackwool.pl/de/kontakt.html"}]}</script>
@@ -366,7 +382,7 @@ a.cicho{text-decoration:none}a.cicho:hover{color:var(--rust)}
 <a class="logo" href="../de/" aria-label="AllPack Wool, Startseite"><img src="../img/logo.png" width="306" height="160" alt="AllPack Wool"></a>
 <nav class="menu" id="menu" aria-label="Hauptmenü">
 <a href="../de/leistungen.html">Leistungen</a>
-<a href="../de/preise.html">Preise</a>
+<a href="../de/preise.html">Preise für Züchter</a>
 <a href="../de/produkte.html">Produkte</a>
 <a href="../de/alpakas-und-wolle.html">Alpakas und Wolle</a>
 <a href="../de/ueber-uns.html">Über uns</a>
@@ -380,27 +396,14 @@ a.cicho{text-decoration:none}a.cicho:hover{color:var(--rust)}
 </div>
 </header>
 <main id="tresc">
-<section class="phero">
-<div class="wrap">
-<div class="pt">
+<section class="phero krotki kh"><div class="wrap"><div class="pt">
 <nav class="okr" aria-label="Sie sind hier"><a href="../de/">Startseite</a> <span aria-hidden="true">/</span> <span aria-current="page">Kontakt</span></nav>
-<h1>Kontakt zu AllPack Wool</h1>
-<p class="lead">Schreiben Sie uns oder rufen Sie an. Wir vereinbaren Umfang, Preis und den Termin für Ihr Vlies.</p>
-</div>
-<div class="fot"><figure><img src="../img/koldra-lozko-600.webp" srcset="../img/koldra-lozko-600.webp 600w, ../img/koldra-lozko-899.webp 899w" sizes="(min-width:900px) 21vw, 50vw" width="899" height="1348" alt="Bettdecke aus Alpakawolle auf einem Bett" fetchpriority="high"></figure><figure><img src="../img/sortowanie-600.webp" srcset="../img/sortowanie-600.webp 600w, ../img/sortowanie-899.webp 899w" sizes="(min-width:900px) 21vw, 50vw" width="899" height="1348" alt="Sortieren von Alpakavlies"></figure></div>
-</div>
-</section>
-<section class="sek" id="formularz"><div class="wrap">
-<div class="kontakt">
-<div><svg class="przedza" viewBox="0 0 118 22" aria-hidden="true"><use href="#skret"/></svg><h2>Schreiben Sie uns, wie viel Vlies Sie haben</h2>
+<h1>Kontakt zu AllPack Wool</h1><p class="lead">Schreiben Sie uns oder rufen Sie an. Wir vereinbaren Umfang, Preis und den Termin für Ihr Vlies.</p>
+<p class="kh-szybko"><a href="tel:+48513391099">+48 513 391 099</a><a href="mailto:biuro@allpackwool.pl">biuro@allpackwool.pl</a></p></div></div></section>
+<section class="sek kf" id="formularz"><div class="wrap">
+<div class="kontakt fz">
+<div class="fbox"><h2>Schreiben Sie uns, wie viel Vlies Sie haben</h2>
 <p class="pk">Wir antworten mit Angebot und Termin. Alles wird individuell vereinbart, per E-Mail oder Telefon.</p>
-<div class="dane">
-<a href="tel:+48513391099"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.3-2 1.4a11 11 0 0 0 7 7l1.4-2 4.3 1.6v3.2c0 1-.8 1.8-1.8 1.8C10.8 20.8 3.2 13.2 3.2 5.3c0-1 .8-1.8 1.8-1.8Z"/></svg><span><b>+48 513 391 099</b><small>anrufen</small></span></a>
-<a href="mailto:biuro@allpackwool.pl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5h17v11h-17z"/><path d="m4 7 8 6 8-6"/></svg><span><b>biuro@allpackwool.pl</b><small>E-Mail schreiben</small></span></a>
-<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11Z"/><path d="M12 12.3a2.3 2.3 0 1 0 0-4.6 2.3 2.3 0 0 0 0 4.6Z"/></svg><span><b>AllPack Wool Sp. z o.o.<br>Topór 89, 05-320 Mrozy</b><small>Vlies nehmen wir auch per Post, Kurier und Paketstation an</small></span></div>
-</div>
-<p class="firma">AllPack Wool Sp. z o.o., Sitz: Topór 89, 05-320 Mrozy, Polen, eingetragen im Unternehmerregister beim Amtsgericht Lublin-Wschód in Lublin mit Sitz in Świdnik unter KRS 0000966157, USt-IdNr. PL8222380711, REGON 385806779, Stammkapital 11.000 PLN voll eingezahlt.</p>
-</div>
 <form id="form" novalidate>
 <div><label for="f-imie">Vor- und Nachname</label><input id="f-imie" name="imie" autocomplete="name" required></div>
 <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
@@ -412,6 +415,15 @@ a.cicho{text-decoration:none}a.cicho:hover{color:var(--rust)}
 <p id="msg" class="pelne" hidden role="status">Vielen Dank. Dies ist eine Vorschau: Auf der fertigen Website geht die Nachricht direkt an das Postfach der Firma.</p>
 </form>
 </div>
+<div class="kd"><svg class="przedza" viewBox="0 0 118 22" aria-hidden="true"><use href="#skret"/></svg>
+<div class="dane">
+<a href="tel:+48513391099"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.3-2 1.4a11 11 0 0 0 7 7l1.4-2 4.3 1.6v3.2c0 1-.8 1.8-1.8 1.8C10.8 20.8 3.2 13.2 3.2 5.3c0-1 .8-1.8 1.8-1.8Z"/></svg><span><b>+48 513 391 099</b><small>anrufen</small></span></a>
+<a href="mailto:biuro@allpackwool.pl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5h17v11h-17z"/><path d="m4 7 8 6 8-6"/></svg><span><b>biuro@allpackwool.pl</b><small>E-Mail schreiben</small></span></a>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11Z"/><path d="M12 12.3a2.3 2.3 0 1 0 0-4.6 2.3 2.3 0 0 0 0 4.6Z"/></svg><span><b>AllPack Wool Sp. z o.o.<br>Topór 89, 05-320 Mrozy</b><small>Vlies nehmen wir auch per Post, Kurier und Paketstation an</small></span></div>
+</div>
+<p class="firma">AllPack Wool Sp. z o.o., Sitz: Topór 89, 05-320 Mrozy, Polen, eingetragen im Unternehmerregister beim Amtsgericht Lublin-Wschód in Lublin mit Sitz in Świdnik unter KRS 0000966157, USt-IdNr. PL8222380711, REGON 385806779, Stammkapital 11.000 PLN voll eingezahlt.</p>
+</div>
+</div>
 <div class="mapa" id="mapa" data-src="https://maps.google.com/maps?q=Top%C3%B3r%2089%2C%2005-320%20Mrozy&amp;z=13&amp;output=embed" data-t="Karte: AllPack Wool, Topór 89, Mrozy"></div>
 </div></section>
 </main>
@@ -422,7 +434,7 @@ a.cicho{text-decoration:none}a.cicho:hover{color:var(--rust)}
 <img src="../img/logo-w.png" width="306" height="160" alt="AllPack Wool" loading="lazy">
 <p>Alpakavlies-Manufaktur. Waschen, Kardieren und Nähen mit Alpakawolle in Topór bei Mrozy, Polen.</p>
 </div>
-<div><h4>Leistungen</h4><ul><li><a href="../de/leistungen.html#pranie">Vlieswäsche</a></li><li><a href="../de/leistungen.html#greplowanie">Kardieren</a></li><li><a href="../de/leistungen.html#koldry">Bettdecken nähen</a></li><li><a href="../de/preise.html">Preise</a></li></ul></div>
+<div><h4>Leistungen</h4><ul><li><a href="../de/leistungen.html#pranie">Vlieswäsche</a></li><li><a href="../de/leistungen.html#greplowanie">Kardieren</a></li><li><a href="../de/leistungen.html#koldry">Bettdecken nähen</a></li><li><a href="../de/preise.html">Preise für Züchter</a></li></ul></div>
 <div><h4>Unternehmen</h4><ul><li><a href="../de/produkte.html">Produkte</a></li><li><a href="../de/alpakas-und-wolle.html">Alpakas und Wolle</a></li><li><a href="../de/ueber-uns.html">Über uns</a></li><li><a href="https://www.facebook.com/people/AllPack-Wool/100091478498142/" rel="noopener" target="_blank">Facebook</a></li></ul></div>
 <div><h4>Kontakt</h4><ul><li><a href="tel:+48513391099">+48 513 391 099</a></li><li><a href="mailto:biuro@allpackwool.pl">biuro@allpackwool.pl</a></li><li>Topór 89, 05-320 Mrozy</li></ul></div>
 </div>
